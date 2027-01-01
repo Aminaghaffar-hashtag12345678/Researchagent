@@ -1,0 +1,6 @@
+crewai[google-genai]
+helium
+selenium
+streamlit
+python-dotenv
+fpdf2
